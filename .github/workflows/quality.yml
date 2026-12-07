@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: 22, cache: npm}
+        with: {node-version: 24, cache: npm}
       - uses: shivammathur/setup-php@v2
         with: {php-version: '8.3', coverage: none}
       - run: sudo apt-get update && sudo apt-get install -y gettext
@@ -36,7 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: 22, cache: npm}
+        with: {node-version: 24, cache: npm}
       - run: npm ci --legacy-peer-deps --no-audit --no-fund
       - run: npm run build
       - run: node tools/write-ci-wp-env.mjs
@@ -57,7 +57,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: 22, cache: npm}
+        with: {node-version: 24, cache: npm}
       - run: npm ci --legacy-peer-deps --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build && node tools/write-ci-wp-env.mjs
@@ -78,7 +78,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: 22, cache: npm}
+        with: {node-version: 24, cache: npm}
       - run: npm ci --legacy-peer-deps --no-audit --no-fund
       - run: npm run build && npm run plugin-zip
       - run: npm run plugin-zip:wordpress

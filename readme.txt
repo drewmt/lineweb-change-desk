@@ -4,7 +4,7 @@ Tags: gutenberg, content management, bulk edit, ai, editorial
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -84,11 +84,17 @@ Their content and revisions remain. Only private Change Desk history, counters a
 
 == Changelog ==
 
+= 0.1.1 =
+* Refresh development and build dependencies and regenerate the admin assets. Proposal workflows and stored data are unchanged.
+
 = 0.1.0 =
 * Initial release candidate: exact text changes, native AI proposals, private jobs, selective application and guarded restore.
 * English/native Greek, responsive administration, explicit provider transfer and bounded quotas.
 
 == Upgrade Notice ==
+
+= 0.1.1 =
+Maintenance release. No settings or data migration.
 
 = 0.1.0 =
 Initial candidate. Verify provider behavior and use staging before production content changes.

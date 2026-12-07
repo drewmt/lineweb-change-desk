@@ -1,6 +1,6 @@
 {
   "name": "lineweb-change-desk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "releaseDate": "2026-10-03 00:00+0000",
   "description": "Reviewed business-information changes for WordPress Gutenberg, with selective apply and guarded restore.",
   "author": "Lineweb",
@@ -34,10 +34,16 @@
     "@wordpress/i18n": "latest"
   },
   "devDependencies": {
-    "eslint": "9.39.5",
     "@playwright/test": "^1.62.1",
     "@wordpress/e2e-test-utils-playwright": "^1.52.0",
-    "@wordpress/env": "latest",
-    "@wordpress/scripts": "^34.0.0"
+    "@wordpress/env": "12.3.0",
+    "@wordpress/scripts": "37.3.0",
+    "eslint": "9.39.5",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "@wp-playground/storage": {
+      "isomorphic-git": "1.38.8"
+    }
   }
 }
