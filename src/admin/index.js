@@ -184,7 +184,7 @@ function Desk() {
 								)
 								.map( ( proposal ) => proposal.post_id )
 						),
-				  ],
+					],
 		};
 		try {
 			const result = await call( `jobs/${ job.id }/${ path }`, 'POST', {
@@ -442,7 +442,7 @@ function Desk() {
 										selected.includes( s.id )
 											? selected.filter(
 													( id ) => id !== s.id
-											  )
+												)
 											: [ ...selected, s.id ]
 									);
 									invalidate();
@@ -530,7 +530,7 @@ function Desk() {
 						: __(
 								'Preview selected content',
 								'lineweb-change-desk'
-						  ) }
+							) }
 				</button>
 			</section>
 			{ preview && ! job && (
@@ -606,11 +606,11 @@ function Desk() {
 							? __(
 									'Prepare exact proposals',
 									'lineweb-change-desk'
-							  )
+								)
 							: __(
 									'Create reviewed AI job',
 									'lineweb-change-desk'
-							  ) }
+								) }
 					</button>
 				</section>
 			) }
@@ -762,7 +762,7 @@ function Desk() {
 											approved.includes( p.id )
 												? approved.filter(
 														( id ) => id !== p.id
-												  )
+													)
 												: [ ...approved, p.id ]
 										)
 									}
@@ -968,11 +968,11 @@ function Desk() {
 									? __(
 											'Exact change',
 											'lineweb-change-desk'
-									  )
+										)
 									: __(
 											'AI proposals',
 											'lineweb-change-desk'
-									  ) }
+										) }
 							</strong>
 							<small>
 								{ time( h.created ) } · { h.sources }{ ' ' }

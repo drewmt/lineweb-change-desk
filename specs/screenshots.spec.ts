@@ -64,7 +64,7 @@ test( 'captures synthetic documentation views', async ( {
 	await page.evaluate( () => window.scrollTo( 0, 0 ) );
 	expect(
 		await page.evaluate(
-			() => document.documentElement.scrollWidth <= innerWidth
+			() => document.documentElement.scrollWidth <= window.innerWidth
 		)
 	).toBe( true );
 	await review.screenshot( {

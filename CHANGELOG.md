@@ -2,6 +2,10 @@
 
 The 0.1 candidate includes review-tested uncertain-write reporting, duplicate-click protection, cancellation coverage, explicit exact-mode validation errors, persisted operation audit details and paginated private history.
 
+## 0.1.1
+
+- Refresh the WordPress development and build toolchain and regenerate the admin JavaScript. No change to proposal workflows or stored data.
+
 ## 0.1.0
 
 - Add a strict WordPress.org package profile with license/readme and no bundled locale catalogs; retain a separate Greek direct-install package.

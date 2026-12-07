@@ -22,7 +22,7 @@ const mappings =
 				),
 				'wp-content/lineweb-tests': path.join( root, 'tests' ),
 				'wp-content/lineweb-catalogs': path.join( root, 'languages' ),
-		  };
+			};
 await writeFile(
 	'.wp-env.json',
 	JSON.stringify(

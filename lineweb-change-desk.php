@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Lineweb Change Desk
  * Description: Review, selectively apply and safely restore business-information text changes in Gutenberg posts and pages.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 7.0
  * Requires PHP: 8.3
  * Author: Andrew Matia / Lineweb
@@ -15,7 +15,7 @@
  * @package Lineweb_Change_Desk
  */
 defined( 'ABSPATH' ) || exit;
-define( 'LWCD_VERSION', '0.1.0' );
+define( 'LWCD_VERSION', '0.1.1' );
 define( 'LWCD_FILE', __FILE__ );
 define( 'LWCD_DIR', __DIR__ );
 foreach ( array( 'scope', 'proposals', 'textfields', 'provider', 'db', 'jobs', 'quota', 'writer', 'lifecycle', 'rest', 'admin' ) as $lwcd_module ) {
